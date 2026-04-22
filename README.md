@@ -1,4 +1,4 @@
-# Self-Pruning Neural Network — Case Study Report
+# Self-Pruning Neural Network: Case Study Report
 
 **Tredence AI Engineering Intern Case Study**  
 **Dataset:** CIFAR-10 | **Framework:** PyTorch  
@@ -52,7 +52,7 @@ The model was trained for **15 epochs** on CIFAR-10 using the **Adam optimizer (
 
 The plot below is generated at the end of `self_pruning.py` and saved as `gate_distribution.png`.
 
-**Expected plot shape for a successful run:**
+**Plot shape for a successful run:**
 
 ![alt text](gate_distribution.png)
 
